@@ -8,7 +8,7 @@ import unicornPlugin from 'eslint-plugin-unicorn';
 
 export default defineFlatConfig([
   {
-    files: ['src/**/*.ts'],
+    files: ['src/**/*.ts', 'specs/**/*.ts'],
     languageOptions: {
       parser,
       globals: {

@@ -13,7 +13,6 @@
 ## Table of Contents
 
 - [Installation](#installation)
-- [Runtime](#runtime)
 - [Usage](#usage)
 - [Contributing](#contributing)
 - [License](#license)
@@ -25,13 +24,6 @@ bun i @archoleat/slugger
 ```
 
 Use `bun i -D @archoleat/slugger` when it is used only by build tooling.
-
-## Runtime
-
-The package is an ES module with no runtime dependencies. It can be imported
-in Node.js or a browser bundle with support for Unicode property escapes in
-regular expressions. Bun is used for repository tooling, not required by the
-published module.
 
 ## Usage
 
