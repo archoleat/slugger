@@ -1,7 +1,6 @@
 import { defineConfig } from 'rollup';
 import { dts } from 'rollup-plugin-dts';
-import { minify } from 'rollup-plugin-esbuild';
-import typescript from '@rollup/plugin-typescript';
+import esbuild from 'rollup-plugin-esbuild';
 
 const sourceFolder = 'src';
 const fileFormat = 'es';
@@ -12,7 +11,7 @@ const outputFile = `${fileName}.js`;
 
 export default defineConfig([
   {
-    plugins: [typescript(), minify()],
+    plugins: [esbuild({ minify: true })],
     input: `${sourceFolder}/${entryFile}`,
     output: {
       file: outputFile,

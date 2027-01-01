@@ -1,4 +1,5 @@
 import { describe, expect, test as spec } from 'bun:test';
+
 import { slugger } from '#src/index.ts';
 
 describe('Slugger Function', () => {
